@@ -28,7 +28,8 @@ Logistic Regression dipilih karena F1 cross-validation tertinggi, variasi antarl
 ```bash
 pip install -r requirements.txt
 python train.py                  
-python -m streamlit run app.py   
+python -m streamlit run app.py
+https://ml-breast-cancer-muzacky-proyekml.streamlit.app/
 ```
 
 ## Fitur Aplikasi
