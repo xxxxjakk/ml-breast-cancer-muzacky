@@ -1,0 +1,4 @@
+Model,Parameter Terbaik,F1 CV (mean),F1 CV (std),Accuracy,Precision,Recall,F1 Uji,AUC
+Logistic Regression,C=0.1,0.9861,0.0042,0.9737,0.9726,0.9861,0.9793,0.9957
+SVM,"C=0.1, gamma=scale, kernel=linear",0.981,0.0082,0.9825,0.9861,0.9861,0.9861,0.9937
+Random Forest,"max_depth=None, n_estimators=200",0.97,0.0146,0.9561,0.9589,0.9722,0.9655,0.9932
